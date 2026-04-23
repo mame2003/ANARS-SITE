@@ -1,0 +1,7 @@
+echo "# ANARS-SITE" >> README.md 
+git init 
+git add README.md ET ADD .
+git commit -m "premier commit" 
+git branch -M main 
+git remote add origin https://github.com/Bally925/ANARS-SITE.git
+ git push -u origin main

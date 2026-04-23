@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ANARS - Actualités</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <style>
+    :root {
+      --primary-color: #0d6efd;
+      --secondary-color: #f8f9fa;
+      --dark-color: #212529;
+    }
+
+    /* Style identique à l'accueil pour la cohérence */
+    .hero-section {
+      background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+      color: white;
+      padding: 60px 0;
+    }
+
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+    }
+
+    .card-img-top {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .badge-date {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+    }
+
+    /* Ajustement carrousel pour les articles */
+    .carousel-item img {
+      height: 400px;
+      object-fit: cover;
+      border-radius: 15px;
+    }
+
+    .section-title {
+      position: relative;
+      padding-bottom: 15px;
+      margin-bottom: 30px;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: var(--primary-color);
+    }
+  </style>
+</head>
+<body class="bg-light">
+
+  <header class="py-4 bg-white">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-0 text-dark" style="letter-spacing: 1px;">SONATEL</h2>
+      <hr class="mx-auto my-2" style="width: 50px; border-top: 3px solid #198754;">
+      <h1 class="h4 text-uppercase fw-light text-muted">Association Nationale des Retraités du Sénégal</h1>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a id="admin-trigger" class="navbar-brand fw-bold text-primary" href="index.php">
+        <i class="bi bi-telephone-outbound-fill me-2"></i>ANARS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="actualite.html">Actualités</a></li>
+          <li class="nav-item"><a class="nav-link" href="document.html">Documents</a></li>
+          <li class="nav-item"><a class="nav-link" href="calendrier.html">Calendrier</a></li>
+          <li class="nav-item"><a class="nav-link" href="pelerinage.html">Pèlerinage</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link active" href="mutuelle.html">Mutuelle</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-primary rounded-pill" href="connexion.html border-radius: 25px;"><i class="bi bi-person-circle me-1"></i> Se connecter</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold mb-3">Journal de l'Association</h1>
+      <p class="lead opacity-75">Suivez les moments forts, les projets et la vie de notre communauté.</p>
+    </div>
+  </section>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold section-title">Dernières Nouvelles</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/ANARS Reçoit Samba Sene (15).jpg" class="card-img-top" alt="actu1">
+            <div class="card-body p-4">
+              <span class="badge-date mb-3 d-inline-block">15 Jan 2025</span>
+              <h5 class="card-title fw-bold">Rencontre avec Samba Sene</h5>
+              <p class="card-text text-muted">Un moment d'échange constructif sur l'avenir des retraités au sein de la structure.</p>
+              <a href="#details1" class="btn btn-link p-0 text-decoration-none fw-bold">Lire l'article complet →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/visite.jpg" class="card-img-top" alt="actu2">
+            <div class="card-body p-4">
+              <span class="badge-date mb-3 d-inline-block">10 Jan 2025</span>
+              <h5 class="card-title fw-bold">Visite Patrimoine Rufisque</h5>
+              <p class="card-text text-muted">Identification des sites historiques pour notre futur musée des télécommunications.</p>
+              <a href="#details2" class="btn btn-link p-0 text-decoration-none fw-bold">Lire l'article complet →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="img/AG.jpg" class="card-img-top" alt="actu3">
+            <div class="card-body p-4">
+              <span class="badge-date mb-3 d-inline-block">05 Jan 2025</span>
+              <h5 class="card-title fw-bold">Réunion Intersyndicale</h5>
+              <p class="card-text text-muted">Les enjeux de la tour intergénérationnelle au cœur des discussions.</p>
+              <a href="#details3" class="btn btn-link p-0 text-decoration-none fw-bold">Lire l'article complet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-white border-top">
+    <div class="container">
+      <div id="details1" class="row mb-5 align-items-center">
+        <div class="col-lg-6">
+          <div id="carouselDetail1" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active"><img src="img/ANARS Reçoit Samba Sene (8).jpg" class="d-block w-100" alt="..."></div>
+              <div class="carousel-item"><img src="img/ANARS Reçoit Samba Sene (14).jpg" class="d-block w-100" alt="..."></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-5 mt-4 mt-lg-0">
+          <h3 class="fw-bold text-primary">ANARS Reçoit Samba Sene</h3>
+          <p class="text-muted"><i class="bi bi-calendar3 me-2"></i>Publié le 15 Janvier 2025</p>
+          <p class="lead">Une rencontre riche en enseignements et en perspectives.</p>
+          <p>Le texte détaillé ici permet d'approfondir les points abordés lors de cette réunion. L'accent a été mis sur la solidarité et le partage d'expérience entre générations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white py-5">
+    <div class="container text-center">
+      <h3 class="fw-bold mb-3">ANARS</h3>
+      <p class="text-secondary">Association Nationale des Retraités de la Sonatel</p>
+      <div class="d-flex justify-content-center gap-3 fs-4 mb-4">
+        <a href="#" class="text-white opacity-75 hover-opacity-100"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white opacity-75 hover-opacity-100"><i class="bi bi-envelope-at-fill"></i></a>
+      </div>
+      <hr class="border-secondary opacity-25">
+      <p class="mb-1">© 2026 ANARS - Tous droits réservés</p>
+      <small class="text-secondary">Site conçu pour le confort et l'information des retraités.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Script Admin (caché sur le logo)
+    let logoClicks = 0;
+    let clickTimer;
+    document.getElementById('admin-trigger').addEventListener('click', function(e) {
+        e.preventDefault();
+        logoClicks++;
+        clearTimeout(clickTimer);
+        if (logoClicks === 3) {
+            window.location.href = 'admin_login.php';
+            logoClicks = 0;
+        }
+        clickTimer = setTimeout(() => { logoClicks = 0; }, 2000);
+    });
+  </script>
+</body>
+</html>
